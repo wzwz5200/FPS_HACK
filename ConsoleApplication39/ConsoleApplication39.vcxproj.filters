@@ -1,0 +1,642 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\SDK">
+      <UniqueIdentifier>{89e2766e-0ded-48b1-a18e-86d57fba21cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\SDK\SDK">
+      <UniqueIdentifier>{209a33d9-ec31-496e-a135-8590da1fd358}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui">
+      <UniqueIdentifier>{3ad7917f-e5c4-4027-9f5d-7327275d2ab0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ConsoleApplication39.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="hack.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_demo.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_draw.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_dx11.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_win32.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_tables.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_widgets.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="test.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dpi.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SDK.h">
+      <Filter>头文件\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Actions.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ActorLayerUtilities.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ActorSequence.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AdvancedWidgets.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AESGCMHandlerComponent.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AIModule.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AnalyticsBlueprintLibrary.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AnimationBudgetAllocator.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AnimationCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AnimationLocomotionLibraryRuntime.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AnimationSharing.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AnimationWarpingRuntime.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AssetRegistry.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Assets.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AssetTags.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioAnalyzer.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioExtensions.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioLinkCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioLinkEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioPlatformConfiguration.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioSynesthesia.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AudioWidgets.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AugmentedReality.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AutoSettings.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\AutoSettingsInput.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\BasicType.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\BlueprintFileUtils.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\BuildPatchServices.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CableComponent.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Chaos.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ChaosSolverEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CinematicCamera.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ClothingSystemRuntimeCommon.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ClothingSystemRuntimeInterface.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ClothingSystemRuntimeNv.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CommonInput.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CommonUI.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ComputeFramework.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ConsoleVariablesEditorRuntime.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ControlRig.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ControlRigSpline.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CoreOnline.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CoreUObject.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\CustomMeshComponent.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Data.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\DataContainer.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\DataflowCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\DataflowEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\DataflowEnginePlugin.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\DataflowNodes.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\DeveloperSettings.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\EngineDamageTypes.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\EngineMessages.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\EngineSettings.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\EnhancedInput.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ExtendedBlueprintsUtilities.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ExtendedMathUtility.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\EyeTracker.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\FieldSystemEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Foliage.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\FullBodyIK.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GameAnalytics.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GameplayCameras.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GameplayTags.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GameplayTasks.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GeometryCache.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GeometryCacheTracks.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GeometryCollectionEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\GeometryFramework.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\HairStrandsCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\HeadMountedDisplay.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\HorizonUI.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Hotfix.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\HttpNetworkReplayStreaming.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\IKRig.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ImageWriteQueue.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ImgMedia.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ImgMediaEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ImgMediaFactory.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\InputCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\InputMapping.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\InteractiveToolsFramework.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\IrisCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\JsonUtilities.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Landmass.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Landscape.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\LevelSequence.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Lobby.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\LocalFileNetworkReplayStreaming.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\LowEntryExtendedStandardLibrary.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Maps.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MaterialShaderQualitySettings.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MediaAssets.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MediaCompositing.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MediaFrameworkUtilities.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MediaIOCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MediaPlate.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MediaUtils.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\merged_AudioMixer_Engine_UMG_MovieScene_MovieSceneTracks_AnimGraphRuntime_Constraints.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\merged_Blueprints_UI.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MeshDescription.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MeshModelingTools.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MeshModelingToolsExp.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MetasoundEngine.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MetasoundFrontend.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ModelingComponents.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ModelingOperators.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ModelViewViewModel.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MoviePlayer.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MovieSceneCapture.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\MRMesh.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\NavigationSystem.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\NetCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Niagara.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\NiagaraAnimNotifies.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\NiagaraCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\NiagaraShader.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OnlineSubsystem.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OnlineSubsystemBlueprints.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OnlineSubsystemOculus.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OnlineSubsystemRedpointEOS.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OnlineSubsystemSteam.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OnlineSubsystemUtils.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OodleNetworkHandlerComponent.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OpenCVHelper.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OpenCVLensCalibration.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OpenCVLensDistortion.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OpenIcon.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OptimusCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\OptimusSettings.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Overlay.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PacketHandler.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Paper2D.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Party.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PBIK.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PhysicsCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PingQoS.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PlayFab.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PlayFabCommon.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PlayFabGSDK.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\POLYGON.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ProceduralMeshComponent.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\PropertyPath.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Qos.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\RedpointEOSAuth.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\RedpointEOSConfig.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Reflex.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Rejoin.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Renderer.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\ResonanceAudio.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\RichTextBlockInlineDecorator.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\RigVM.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Sentry.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SequencerScripting.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Serialization.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SessionMessages.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SettingControls.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SignificanceManager.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\Slate.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SlateCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SoundCueTemplates.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SoundFields.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SoundUtilities.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\StaticMeshDescription.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SteamCore.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\SteamCoreWeb.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\StructUtils.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\TemplateSequence.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\TimeManagement.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\TransformCuller.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\TypedElementFramework.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\TypedElementRuntime.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\VaRest.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\VariantManagerContent.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\VectorVM.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\WaveTable.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\WebBrowser.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\WidgetCarousel.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SDK\WidgetFunctionLibrary.h">
+      <Filter>头文件\SDK\SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="hack.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="math_.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imconfig.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_dx11.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_win32.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_internal.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_rectpack.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_textedit.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_truetype.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="SimpleOV.hpp">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="test.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dpi.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

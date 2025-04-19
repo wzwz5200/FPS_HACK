@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{57f49c72-9be3-4349-84b1-9aefd28e645a}</ProjectGuid>
+    <RootNamespace>ConsoleApplication39</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>FPS_HACK</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ExternalIncludePath>C:\Users\dev\Downloads\Compressed\ZfD1river\ZfDriver-main\ZfDriver;$(ExternalIncludePath)</ExternalIncludePath>
+    <LibraryPath>C:\Users\dev\Downloads\Compressed\ZfDriver\ZfDriver-main\ZfDriver\x64\Debug\;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ExternalIncludePath>C:\Users\dev\Downloads\Compressed\ZfD1river\ZfDriver-main\ZfDriver;$(ExternalIncludePath)</ExternalIncludePath>
+    <LibraryPath>C:\Users\dev\Downloads\Compressed\ZfDriver\ZfDriver-main\ZfDriver\x64\Debug\;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>ZfDriver.lib;d3d11.lib;d3dcompiler.lib;dxgi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>ZfDriver.lib;d3d11.lib;d3dcompiler.lib;dxgi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ConsoleApplication39.cpp" />
+    <ClCompile Include="dpi.cpp" />
+    <ClCompile Include="hack.cpp" />
+    <ClCompile Include="ImGui\imgui.cpp" />
+    <ClCompile Include="ImGui\imgui_demo.cpp" />
+    <ClCompile Include="ImGui\imgui_draw.cpp" />
+    <ClCompile Include="ImGui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="ImGui\imgui_impl_win32.cpp" />
+    <ClCompile Include="ImGui\imgui_tables.cpp" />
+    <ClCompile Include="ImGui\imgui_widgets.cpp" />
+    <ClCompile Include="test.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="dpi.h" />
+    <ClInclude Include="hack.h" />
+    <ClInclude Include="ImGui\imconfig.h" />
+    <ClInclude Include="ImGui\imgui.h" />
+    <ClInclude Include="ImGui\imgui_impl_dx11.h" />
+    <ClInclude Include="ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="ImGui\imgui_internal.h" />
+    <ClInclude Include="ImGui\imstb_rectpack.h" />
+    <ClInclude Include="ImGui\imstb_textedit.h" />
+    <ClInclude Include="ImGui\imstb_truetype.h" />
+    <ClInclude Include="math_.h" />
+    <ClInclude Include="SDK.h" />
+    <ClInclude Include="SDK\Actions.h" />
+    <ClInclude Include="SDK\ActorLayerUtilities.h" />
+    <ClInclude Include="SDK\ActorSequence.h" />
+    <ClInclude Include="SDK\AdvancedWidgets.h" />
+    <ClInclude Include="SDK\AESGCMHandlerComponent.h" />
+    <ClInclude Include="SDK\AIModule.h" />
+    <ClInclude Include="SDK\AnalyticsBlueprintLibrary.h" />
+    <ClInclude Include="SDK\AnimationBudgetAllocator.h" />
+    <ClInclude Include="SDK\AnimationCore.h" />
+    <ClInclude Include="SDK\AnimationLocomotionLibraryRuntime.h" />
+    <ClInclude Include="SDK\AnimationSharing.h" />
+    <ClInclude Include="SDK\AnimationWarpingRuntime.h" />
+    <ClInclude Include="SDK\AssetRegistry.h" />
+    <ClInclude Include="SDK\Assets.h" />
+    <ClInclude Include="SDK\AssetTags.h" />
+    <ClInclude Include="SDK\AudioAnalyzer.h" />
+    <ClInclude Include="SDK\AudioExtensions.h" />
+    <ClInclude Include="SDK\AudioLinkCore.h" />
+    <ClInclude Include="SDK\AudioLinkEngine.h" />
+    <ClInclude Include="SDK\AudioPlatformConfiguration.h" />
+    <ClInclude Include="SDK\AudioSynesthesia.h" />
+    <ClInclude Include="SDK\AudioWidgets.h" />
+    <ClInclude Include="SDK\AugmentedReality.h" />
+    <ClInclude Include="SDK\AutoSettings.h" />
+    <ClInclude Include="SDK\AutoSettingsInput.h" />
+    <ClInclude Include="SDK\BasicType.h" />
+    <ClInclude Include="SDK\BlueprintFileUtils.h" />
+    <ClInclude Include="SDK\BuildPatchServices.h" />
+    <ClInclude Include="SDK\CableComponent.h" />
+    <ClInclude Include="SDK\Chaos.h" />
+    <ClInclude Include="SDK\ChaosSolverEngine.h" />
+    <ClInclude Include="SDK\CinematicCamera.h" />
+    <ClInclude Include="SDK\ClothingSystemRuntimeCommon.h" />
+    <ClInclude Include="SDK\ClothingSystemRuntimeInterface.h" />
+    <ClInclude Include="SDK\ClothingSystemRuntimeNv.h" />
+    <ClInclude Include="SDK\CommonInput.h" />
+    <ClInclude Include="SDK\CommonUI.h" />
+    <ClInclude Include="SDK\ComputeFramework.h" />
+    <ClInclude Include="SDK\ConsoleVariablesEditorRuntime.h" />
+    <ClInclude Include="SDK\ControlRig.h" />
+    <ClInclude Include="SDK\ControlRigSpline.h" />
+    <ClInclude Include="SDK\CoreOnline.h" />
+    <ClInclude Include="SDK\CoreUObject.h" />
+    <ClInclude Include="SDK\CustomMeshComponent.h" />
+    <ClInclude Include="SDK\Data.h" />
+    <ClInclude Include="SDK\DataContainer.h" />
+    <ClInclude Include="SDK\DataflowCore.h" />
+    <ClInclude Include="SDK\DataflowEngine.h" />
+    <ClInclude Include="SDK\DataflowEnginePlugin.h" />
+    <ClInclude Include="SDK\DataflowNodes.h" />
+    <ClInclude Include="SDK\DeveloperSettings.h" />
+    <ClInclude Include="SDK\EngineDamageTypes.h" />
+    <ClInclude Include="SDK\EngineMessages.h" />
+    <ClInclude Include="SDK\EngineSettings.h" />
+    <ClInclude Include="SDK\EnhancedInput.h" />
+    <ClInclude Include="SDK\ExtendedBlueprintsUtilities.h" />
+    <ClInclude Include="SDK\ExtendedMathUtility.h" />
+    <ClInclude Include="SDK\EyeTracker.h" />
+    <ClInclude Include="SDK\FieldSystemEngine.h" />
+    <ClInclude Include="SDK\Foliage.h" />
+    <ClInclude Include="SDK\FullBodyIK.h" />
+    <ClInclude Include="SDK\GameAnalytics.h" />
+    <ClInclude Include="SDK\GameplayCameras.h" />
+    <ClInclude Include="SDK\GameplayTags.h" />
+    <ClInclude Include="SDK\GameplayTasks.h" />
+    <ClInclude Include="SDK\GeometryCache.h" />
+    <ClInclude Include="SDK\GeometryCacheTracks.h" />
+    <ClInclude Include="SDK\GeometryCollectionEngine.h" />
+    <ClInclude Include="SDK\GeometryFramework.h" />
+    <ClInclude Include="SDK\HairStrandsCore.h" />
+    <ClInclude Include="SDK\HeadMountedDisplay.h" />
+    <ClInclude Include="SDK\HorizonUI.h" />
+    <ClInclude Include="SDK\Hotfix.h" />
+    <ClInclude Include="SDK\HttpNetworkReplayStreaming.h" />
+    <ClInclude Include="SDK\IKRig.h" />
+    <ClInclude Include="SDK\ImageWriteQueue.h" />
+    <ClInclude Include="SDK\ImgMedia.h" />
+    <ClInclude Include="SDK\ImgMediaEngine.h" />
+    <ClInclude Include="SDK\ImgMediaFactory.h" />
+    <ClInclude Include="SDK\InputCore.h" />
+    <ClInclude Include="SDK\InputMapping.h" />
+    <ClInclude Include="SDK\InteractiveToolsFramework.h" />
+    <ClInclude Include="SDK\IrisCore.h" />
+    <ClInclude Include="SDK\JsonUtilities.h" />
+    <ClInclude Include="SDK\Landmass.h" />
+    <ClInclude Include="SDK\Landscape.h" />
+    <ClInclude Include="SDK\LevelSequence.h" />
+    <ClInclude Include="SDK\Lobby.h" />
+    <ClInclude Include="SDK\LocalFileNetworkReplayStreaming.h" />
+    <ClInclude Include="SDK\LowEntryExtendedStandardLibrary.h" />
+    <ClInclude Include="SDK\Maps.h" />
+    <ClInclude Include="SDK\MaterialShaderQualitySettings.h" />
+    <ClInclude Include="SDK\MediaAssets.h" />
+    <ClInclude Include="SDK\MediaCompositing.h" />
+    <ClInclude Include="SDK\MediaFrameworkUtilities.h" />
+    <ClInclude Include="SDK\MediaIOCore.h" />
+    <ClInclude Include="SDK\MediaPlate.h" />
+    <ClInclude Include="SDK\MediaUtils.h" />
+    <ClInclude Include="SDK\merged_AudioMixer_Engine_UMG_MovieScene_MovieSceneTracks_AnimGraphRuntime_Constraints.h" />
+    <ClInclude Include="SDK\merged_Blueprints_UI.h" />
+    <ClInclude Include="SDK\MeshDescription.h" />
+    <ClInclude Include="SDK\MeshModelingTools.h" />
+    <ClInclude Include="SDK\MeshModelingToolsExp.h" />
+    <ClInclude Include="SDK\MetasoundEngine.h" />
+    <ClInclude Include="SDK\MetasoundFrontend.h" />
+    <ClInclude Include="SDK\ModelingComponents.h" />
+    <ClInclude Include="SDK\ModelingOperators.h" />
+    <ClInclude Include="SDK\ModelViewViewModel.h" />
+    <ClInclude Include="SDK\MoviePlayer.h" />
+    <ClInclude Include="SDK\MovieSceneCapture.h" />
+    <ClInclude Include="SDK\MRMesh.h" />
+    <ClInclude Include="SDK\NavigationSystem.h" />
+    <ClInclude Include="SDK\NetCore.h" />
+    <ClInclude Include="SDK\Niagara.h" />
+    <ClInclude Include="SDK\NiagaraAnimNotifies.h" />
+    <ClInclude Include="SDK\NiagaraCore.h" />
+    <ClInclude Include="SDK\NiagaraShader.h" />
+    <ClInclude Include="SDK\OnlineSubsystem.h" />
+    <ClInclude Include="SDK\OnlineSubsystemBlueprints.h" />
+    <ClInclude Include="SDK\OnlineSubsystemOculus.h" />
+    <ClInclude Include="SDK\OnlineSubsystemRedpointEOS.h" />
+    <ClInclude Include="SDK\OnlineSubsystemSteam.h" />
+    <ClInclude Include="SDK\OnlineSubsystemUtils.h" />
+    <ClInclude Include="SDK\OodleNetworkHandlerComponent.h" />
+    <ClInclude Include="SDK\OpenCVHelper.h" />
+    <ClInclude Include="SDK\OpenCVLensCalibration.h" />
+    <ClInclude Include="SDK\OpenCVLensDistortion.h" />
+    <ClInclude Include="SDK\OpenIcon.h" />
+    <ClInclude Include="SDK\OptimusCore.h" />
+    <ClInclude Include="SDK\OptimusSettings.h" />
+    <ClInclude Include="SDK\Overlay.h" />
+    <ClInclude Include="SDK\PacketHandler.h" />
+    <ClInclude Include="SDK\Paper2D.h" />
+    <ClInclude Include="SDK\Party.h" />
+    <ClInclude Include="SDK\PBIK.h" />
+    <ClInclude Include="SDK\PhysicsCore.h" />
+    <ClInclude Include="SDK\PingQoS.h" />
+    <ClInclude Include="SDK\PlayFab.h" />
+    <ClInclude Include="SDK\PlayFabCommon.h" />
+    <ClInclude Include="SDK\PlayFabGSDK.h" />
+    <ClInclude Include="SDK\POLYGON.h" />
+    <ClInclude Include="SDK\ProceduralMeshComponent.h" />
+    <ClInclude Include="SDK\PropertyPath.h" />
+    <ClInclude Include="SDK\Qos.h" />
+    <ClInclude Include="SDK\RedpointEOSAuth.h" />
+    <ClInclude Include="SDK\RedpointEOSConfig.h" />
+    <ClInclude Include="SDK\Reflex.h" />
+    <ClInclude Include="SDK\Rejoin.h" />
+    <ClInclude Include="SDK\Renderer.h" />
+    <ClInclude Include="SDK\ResonanceAudio.h" />
+    <ClInclude Include="SDK\RichTextBlockInlineDecorator.h" />
+    <ClInclude Include="SDK\RigVM.h" />
+    <ClInclude Include="SDK\Sentry.h" />
+    <ClInclude Include="SDK\SequencerScripting.h" />
+    <ClInclude Include="SDK\Serialization.h" />
+    <ClInclude Include="SDK\SessionMessages.h" />
+    <ClInclude Include="SDK\SettingControls.h" />
+    <ClInclude Include="SDK\SignificanceManager.h" />
+    <ClInclude Include="SDK\Slate.h" />
+    <ClInclude Include="SDK\SlateCore.h" />
+    <ClInclude Include="SDK\SoundCueTemplates.h" />
+    <ClInclude Include="SDK\SoundFields.h" />
+    <ClInclude Include="SDK\SoundUtilities.h" />
+    <ClInclude Include="SDK\StaticMeshDescription.h" />
+    <ClInclude Include="SDK\SteamCore.h" />
+    <ClInclude Include="SDK\SteamCoreWeb.h" />
+    <ClInclude Include="SDK\StructUtils.h" />
+    <ClInclude Include="SDK\TemplateSequence.h" />
+    <ClInclude Include="SDK\TimeManagement.h" />
+    <ClInclude Include="SDK\TransformCuller.h" />
+    <ClInclude Include="SDK\TypedElementFramework.h" />
+    <ClInclude Include="SDK\TypedElementRuntime.h" />
+    <ClInclude Include="SDK\VaRest.h" />
+    <ClInclude Include="SDK\VariantManagerContent.h" />
+    <ClInclude Include="SDK\VectorVM.h" />
+    <ClInclude Include="SDK\WaveTable.h" />
+    <ClInclude Include="SDK\WebBrowser.h" />
+    <ClInclude Include="SDK\WidgetCarousel.h" />
+    <ClInclude Include="SDK\WidgetFunctionLibrary.h" />
+    <ClInclude Include="SimpleOV.hpp" />
+    <ClInclude Include="test.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
